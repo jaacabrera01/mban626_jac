@@ -89,10 +89,12 @@ def render(selected_year=None):
         upcoming = df
 
 
-    # Bar chart: Holidays per month
+    # Bar chart: Holidays per month (calendar order)
     with st.container(border=True):
         st.markdown('### Holidays per Month')
-        month_counts = df['month'].value_counts().sort_index()
+        # Define calendar order for months
+        calendar_months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+        month_counts = df['month'].value_counts().reindex(calendar_months, fill_value=0)
         fig = px.bar(
             x=month_counts.index,
             y=month_counts.values,
