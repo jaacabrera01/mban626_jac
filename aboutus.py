@@ -25,7 +25,7 @@ def render(df, df_raw, selected_year):
         #### Purpose
         This interactive HR Analytics Dashboard provides comprehensive workforce insights to support 
         data-driven decision-making in human resource management. Developed as a final project for 
-        **MBAN620 CGON01 - Business Data Visualization** at Mapúa University Makati, this platform 
+        **MBAN626 - AI and Data Analytics Strategy** at Mapúa University Makati, this platform 
         consolidates 6 years of HR data (2020-2025) covering 1,400+ employees.
         
         #### Key Objectives
@@ -308,7 +308,6 @@ def render(df, df_raw, selected_year):
     # -----------------------------
     with st.container(border=True):
         st.markdown("### 📧 Contact Information & Resources")
-        st.markdown("**GitHub**: https://github.com/jaacabreraschool-tech/MBAN620")
         st.markdown("We welcome feedback to improve this dashboard. **Submit via**: Email above")
     
     # -----------------------------
@@ -317,7 +316,7 @@ def render(df, df_raw, selected_year):
     st.markdown("---")
     st.markdown("""
     <div style='text-align: center; color: gray; font-size: 12px;'>
-    &copy; 2026 Agustin, Pacheco, Cabrera | MBAN626 - AI and Data Analytics Strategy | Mapúa University Makati<br>
+    &copy; 2026 Agustin, Cabrera | MBAN626 - AI and Data Analytics Strategy | Mapúa University Makati<br>
     Final Dashboard Project | Master in Analytics (MAN) | March 2026
     </div>
     """, unsafe_allow_html=True)
