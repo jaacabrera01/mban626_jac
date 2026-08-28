@@ -210,9 +210,8 @@ def render(df, df_raw, selected_year, df_attrition=None, summary_file="HR Cleane
                     selected_month = ["All"]
 
             # Prepare month column
-            # Try both explicit and flexible parsing for Resignation Date
             df_raw["Month"] = pd.to_datetime(
-                df_raw["Resignation Date"], errors='coerce', infer_datetime_format=True
+                df_raw["Resignation Date"], errors='coerce'
             ).dt.month_name()
 
             # Filter resignees, drop duplicates by Full Name and Year, optionally filter by month
